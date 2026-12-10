@@ -15,5 +15,10 @@
         <module name="Ejercicio01" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Ejercicio02" target="21" />
+      <module name="Ejercicio03" target="25" />
+      <module name="Ejercicio08" target="25" />
+    </bytecodeTargetLevel>
   </component>
 </project>

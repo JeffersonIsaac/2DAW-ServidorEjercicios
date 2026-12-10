@@ -3,6 +3,9 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/DWES-SERVIDOR.iml" filepath="$PROJECT_DIR$/.idea/DWES-SERVIDOR.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EjerciciosClaseServ/Ejercicio02/Ejercicio02.iml" filepath="$PROJECT_DIR$/EjerciciosClaseServ/Ejercicio02/Ejercicio02.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EjerciciosClaseServ/Ejercicio03/Ejercicio03.iml" filepath="$PROJECT_DIR$/EjerciciosClaseServ/Ejercicio03/Ejercicio03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Ejercicio08.iml" filepath="$PROJECT_DIR$/Ejercicio08.iml" />
     </modules>
   </component>
 </project>

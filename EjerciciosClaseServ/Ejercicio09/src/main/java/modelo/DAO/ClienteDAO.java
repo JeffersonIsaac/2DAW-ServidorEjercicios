@@ -31,7 +31,6 @@ public class ClienteDAO {
 
     }
 
-
     private Cliente leerCliente( ResultSet filas) throws SQLException{
         Cliente cliente = new Cliente();
                 cliente.setId(filas.getLong("id"));
